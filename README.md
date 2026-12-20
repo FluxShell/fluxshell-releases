@@ -6,9 +6,9 @@ Official binary release distribution for FluxShell. Source code lives in [FluxSh
 
 | Component | Latest Alpha | Release tag pattern | Assets |
 | --- | --- | --- | --- |
-| Android (arm64) | `0.1.0-alpha.4.5.4` (versionCode 29) | `v<version>` (e.g. `v0.1.0-alpha.4.5.4`) | signed `FluxShell-<version>-arm64.apk`, `SHA256SUMS.txt` |
-| Windows Desktop (x64) | `0.1.0-alpha.8.4` | `desktop-v<version>` | `FluxShell-<version>-Setup-x64.exe`, `SHA256SUMS.txt` |
-| Relay (self-hosted) | `1.0.0` | `relay-v<version>` | `FluxShell-Relay-<version>-src.tar.gz`, `SHA256SUMS.txt` |
+| Android (arm64) | `0.1.0-alpha.4.5.5` (versionCode 30) | `v<version>` | signed `FluxShell-<version>-arm64.apk`, `SHA256SUMS.txt` |
+| Windows Desktop (x64) | `0.1.0-alpha.8.7` | `desktop-v<version>` | `FluxShell-<version>-Setup-x64.exe`, `SHA256SUMS.txt` |
+| Relay (self-hosted) | `1.0.1` | `relay-v<version>` | `FluxShell-Relay-<version>-src.tar.gz`, `SHA256SUMS.txt` |
 
 Previous releases and tags (`0.1.0-alpha.4.3.x`, `0.1.0-alpha.3.x`, repository expansions, package updates) are kept unchanged.
 
